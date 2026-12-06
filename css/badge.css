@@ -1,0 +1,124 @@
+.hero__art {
+    position: relative;
+    justify-self: center;
+    width: min(100%, 400px);
+    aspect-ratio: 400 / 540;
+}
+
+.chain {
+    position: absolute;
+    left: -65%;
+    top: -59.259%;
+    width: 165%;
+    max-width: none;
+    height: 159.259%;
+    overflow: visible;
+    pointer-events: none;
+    filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.85)) drop-shadow(0 2px 2px rgba(2, 5, 16, 0.5));
+}
+
+.chain--back {
+    z-index: 1;
+}
+
+.chain--front {
+    z-index: 4;
+}
+
+.badge-shadow {
+    position: absolute;
+    left: 20%;
+    right: 16%;
+    bottom: 4%;
+    z-index: 0;
+    height: 34px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.6), transparent 70%);
+    filter: blur(9px);
+    pointer-events: none;
+}
+
+.badge-card {
+    position: absolute;
+    left: 30%;
+    top: 33%;
+    z-index: 2;
+    width: 65%;
+    height: 62%;
+    padding: 10% 4% 4%;
+    display: block;
+    border-radius: 16px;
+    background: transparent;
+    cursor: pointer;
+    transform: rotate(-10deg);
+    transform-origin: 50% 5.97%;
+    transition: transform 0.35s var(--ease);
+}
+
+.badge-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 16px;
+    background:
+        repeating-linear-gradient(112deg,
+            rgba(255, 255, 255, 0.2) 0 1px,
+            rgba(255, 255, 255, 0) 1px 3px),
+        linear-gradient(150deg,
+            #f6f8fb 0%, #c3c9d4 16%, #eef1f6 34%,
+            #9ba3b1 58%, #d8dde6 78%, #f7f9fc 100%);
+    box-shadow:
+        inset 0 1px 0 #fff,
+        inset 0 -2px 6px rgba(0, 0, 0, 0.28);
+    -webkit-mask: radial-gradient(ellipse 5.769% 4.478% at 50% 5.97%,
+            transparent 0 97%, #000 100%);
+    mask: radial-gradient(ellipse 5.769% 4.478% at 50% 5.97%,
+            transparent 0 97%, #000 100%);
+}
+
+.badge-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    border-radius: 16px;
+    box-shadow: 0 20px 34px -14px rgba(2, 5, 16, 0.65);
+    pointer-events: none;
+}
+
+.badge-card:hover {
+    transform: rotate(-7deg) translateY(-2px);
+}
+
+.badge-card__photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+    box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.35),
+        inset 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.badge-hole {
+    position: absolute;
+    left: 50%;
+    top: 5.97%;
+    z-index: 2;
+    width: 13.08%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle closest-side,
+        transparent 0 88%,
+        rgba(255, 255, 255, 0.45) 89% 93%,
+        rgba(0, 0, 0, 0.3) 94% 100%);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+html[data-theme="light"] .badge-card::after {
+    box-shadow: 0 18px 30px -14px rgba(24, 34, 80, 0.45);
+}

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-260 -320 660 860">
+    <defs>
+        <linearGradient id="chainMetalfront" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#aab2be"/>
+            <stop offset="0.4" stop-color="#5f6875"/>
+            <stop offset="0.6" stop-color="#8e97a4"/>
+            <stop offset="1" stop-color="#3c424c"/>
+        </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#chainMetalfront)" stroke-width="1.5">
+            <ellipse cx="250.0" cy="198.0" rx="5.2" ry="3.0" transform="rotate(-155.6 250.0 198.0)"/>
+            <ellipse cx="244.1" cy="195.4" rx="5.2" ry="3.0" transform="rotate(-67.3 244.1 195.4)"/>
+            <ellipse cx="238.1" cy="193.0" rx="5.2" ry="3.0" transform="rotate(-158.8 238.1 193.0)"/>
+            <ellipse cx="232.0" cy="190.7" rx="5.2" ry="3.0" transform="rotate(-70.5 232.0 190.7)"/>
+            <ellipse cx="225.8" cy="188.6" rx="5.2" ry="3.0" transform="rotate(-161.7 225.8 188.6)"/>
+            <ellipse cx="219.7" cy="186.7" rx="5.2" ry="3.0" transform="rotate(-72.9 219.7 186.7)"/>
+            <ellipse cx="213.5" cy="184.8" rx="5.2" ry="3.0" transform="rotate(-164.0 213.5 184.8)"/>
+            <ellipse cx="207.2" cy="183.1" rx="5.2" ry="3.0" transform="rotate(-75.2 207.2 183.1)"/>
+            <ellipse cx="200.9" cy="181.5" rx="5.2" ry="3.0" transform="rotate(-166.1 200.9 181.5)"/>
+            <ellipse cx="194.6" cy="180.0" rx="5.2" ry="3.0" transform="rotate(-77.0 194.6 180.0)"/>
+            <ellipse cx="188.3" cy="178.6" rx="5.2" ry="3.0" transform="rotate(-167.8 188.3 178.6)"/>
+            <ellipse cx="182.0" cy="177.3" rx="5.2" ry="3.0" transform="rotate(-78.8 182.0 177.3)"/>
+            <ellipse cx="175.6" cy="176.0" rx="5.2" ry="3.0" transform="rotate(-169.5 175.6 176.0)"/>
+            <ellipse cx="169.2" cy="174.9" rx="5.2" ry="3.0" transform="rotate(-80.1 169.2 174.9)"/>
+            <ellipse cx="162.8" cy="173.8" rx="5.2" ry="3.0" transform="rotate(-170.8 162.8 173.8)"/>
+            <ellipse cx="156.4" cy="172.8" rx="5.2" ry="3.0" transform="rotate(-81.5 156.4 172.8)"/>
+            <ellipse cx="150.0" cy="171.9" rx="5.2" ry="3.0" transform="rotate(-172.0 150.0 171.9)"/>
+            <ellipse cx="143.6" cy="171.0" rx="5.2" ry="3.0" transform="rotate(-82.7 143.6 171.0)"/>
+            <ellipse cx="137.2" cy="170.3" rx="5.2" ry="3.0" transform="rotate(-173.3 137.2 170.3)"/>
+            <ellipse cx="130.7" cy="169.5" rx="5.2" ry="3.0" transform="rotate(-82.7 130.7 169.5)"/>
+            <ellipse cx="124.3" cy="168.6" rx="5.2" ry="3.0" transform="rotate(-171.8 124.3 168.6)"/>
+            <ellipse cx="117.9" cy="167.6" rx="5.2" ry="3.0" transform="rotate(-81.0 117.9 167.6)"/>
+            <ellipse cx="111.5" cy="166.6" rx="5.2" ry="3.0" transform="rotate(-170.2 111.5 166.6)"/>
+            <ellipse cx="105.1" cy="165.5" rx="5.2" ry="3.0" transform="rotate(-79.8 105.1 165.5)"/>
+            <ellipse cx="98.8" cy="164.3" rx="5.2" ry="3.0" transform="rotate(-169.0 98.8 164.3)"/>
+            <ellipse cx="92.4" cy="163.0" rx="5.2" ry="3.0" transform="rotate(-78.2 92.4 163.0)"/>
+            <ellipse cx="86.1" cy="161.6" rx="5.2" ry="3.0" transform="rotate(-167.4 86.1 161.6)"/>
+            <ellipse cx="79.8" cy="160.2" rx="5.2" ry="3.0" transform="rotate(-76.7 79.8 160.2)"/>
+            <ellipse cx="73.5" cy="158.7" rx="5.2" ry="3.0" transform="rotate(-166.3 73.5 158.7)"/>
+            <ellipse cx="67.2" cy="157.1" rx="5.2" ry="3.0" transform="rotate(-75.5 67.2 157.1)"/>
+            <ellipse cx="60.9" cy="155.4" rx="5.2" ry="3.0" transform="rotate(-164.7 60.9 155.4)"/>
+            <ellipse cx="54.7" cy="153.7" rx="5.2" ry="3.0" transform="rotate(-74.0 54.7 153.7)"/>
+            <ellipse cx="48.4" cy="151.9" rx="5.2" ry="3.0" transform="rotate(-163.6 48.4 151.9)"/>
+            <ellipse cx="42.2" cy="150.0" rx="5.2" ry="3.0" transform="rotate(-72.8 42.2 150.0)"/>
+            <ellipse cx="36.1" cy="148.0" rx="5.2" ry="3.0" transform="rotate(-162.0 36.1 148.0)"/>
+            <ellipse cx="29.9" cy="146.0" rx="5.2" ry="3.0" transform="rotate(-71.6 29.9 146.0)"/>
+            <ellipse cx="23.8" cy="143.9" rx="5.2" ry="3.0" transform="rotate(-160.8 23.8 143.9)"/>
+            <ellipse cx="17.7" cy="141.8" rx="5.2" ry="3.0" transform="rotate(-70.4 17.7 141.8)"/>
+            <ellipse cx="11.6" cy="139.5" rx="5.2" ry="3.0" transform="rotate(-159.6 11.6 139.5)"/>
+            <ellipse cx="5.5" cy="137.2" rx="5.2" ry="3.0" transform="rotate(-68.7 5.5 137.2)"/>
+            <ellipse cx="-0.5" cy="134.9" rx="5.2" ry="3.0" transform="rotate(-158.3 -0.5 134.9)"/>
+            <ellipse cx="-6.5" cy="132.4" rx="5.2" ry="3.0" transform="rotate(-67.4 -6.5 132.4)"/>
+            <ellipse cx="-12.5" cy="129.9" rx="5.2" ry="3.0" transform="rotate(-157.0 -12.5 129.9)"/>
+            <ellipse cx="-18.4" cy="127.3" rx="5.2" ry="3.0" transform="rotate(-66.1 -18.4 127.3)"/>
+            <ellipse cx="-24.4" cy="124.7" rx="5.2" ry="3.0" transform="rotate(-155.7 -24.4 124.7)"/>
+            <ellipse cx="-30.2" cy="122.0" rx="5.2" ry="3.0" transform="rotate(-64.8 -30.2 122.0)"/>
+            <ellipse cx="-36.1" cy="119.2" rx="5.2" ry="3.0" transform="rotate(-153.9 -36.1 119.2)"/>
+            <ellipse cx="-41.9" cy="116.3" rx="5.2" ry="3.0" transform="rotate(-63.4 -41.9 116.3)"/>
+            <ellipse cx="-47.7" cy="113.4" rx="5.2" ry="3.0" transform="rotate(-152.4 -47.7 113.4)"/>
+            <ellipse cx="-53.4" cy="110.3" rx="5.2" ry="3.0" transform="rotate(-61.9 -53.4 110.3)"/>
+            <ellipse cx="-59.1" cy="107.2" rx="5.2" ry="3.0" transform="rotate(-150.9 -59.1 107.2)"/>
+            <ellipse cx="-64.7" cy="104.1" rx="5.2" ry="3.0" transform="rotate(-60.4 -64.7 104.1)"/>
+            <ellipse cx="-70.3" cy="100.8" rx="5.2" ry="3.0" transform="rotate(-149.4 -70.3 100.8)"/>
+            <ellipse cx="-75.9" cy="97.5" rx="5.2" ry="3.0" transform="rotate(-58.9 -75.9 97.5)"/>
+            <ellipse cx="-81.4" cy="94.1" rx="5.2" ry="3.0" transform="rotate(-147.8 -81.4 94.1)"/>
+            <ellipse cx="-86.9" cy="90.6" rx="5.2" ry="3.0" transform="rotate(-57.3 -86.9 90.6)"/>
+            <ellipse cx="-92.3" cy="87.0" rx="5.2" ry="3.0" transform="rotate(-146.2 -92.3 87.0)"/>
+            <ellipse cx="-97.6" cy="83.4" rx="5.2" ry="3.0" transform="rotate(-55.6 -97.6 83.4)"/>
+            <ellipse cx="-102.9" cy="79.7" rx="5.2" ry="3.0" transform="rotate(-144.4 -102.9 79.7)"/>
+            <ellipse cx="-108.2" cy="75.9" rx="5.2" ry="3.0" transform="rotate(-53.2 -108.2 75.9)"/>
+            <ellipse cx="-113.4" cy="72.0" rx="5.2" ry="3.0" transform="rotate(-142.6 -113.4 72.0)"/>
+            <ellipse cx="-118.5" cy="68.0" rx="5.2" ry="3.0" transform="rotate(-51.4 -118.5 68.0)"/>
+            <ellipse cx="-123.5" cy="63.9" rx="5.2" ry="3.0" transform="rotate(-140.8 -123.5 63.9)"/>
+            <ellipse cx="-128.5" cy="59.8" rx="5.2" ry="3.0" transform="rotate(-49.5 -128.5 59.8)"/>
+            <ellipse cx="-133.4" cy="55.5" rx="5.2" ry="3.0" transform="rotate(-138.8 -133.4 55.5)"/>
+            <ellipse cx="-138.2" cy="51.2" rx="5.2" ry="3.0" transform="rotate(-47.4 -138.2 51.2)"/>
+            <ellipse cx="-143.0" cy="46.8" rx="5.2" ry="3.0" transform="rotate(-136.8 -143.0 46.8)"/>
+            <ellipse cx="-147.7" cy="42.3" rx="5.2" ry="3.0" transform="rotate(-45.4 -147.7 42.3)"/>
+            <ellipse cx="-151.4" cy="37.1" rx="5.2" ry="3.0" transform="rotate(-116.1 -151.4 37.1)"/>
+            <ellipse cx="-154.2" cy="31.3" rx="5.2" ry="3.0" transform="rotate(-24.4 -154.2 31.3)"/>
+            <ellipse cx="-156.8" cy="25.3" rx="5.2" ry="3.0" transform="rotate(-112.8 -156.8 25.3)"/>
+            <ellipse cx="-159.2" cy="19.3" rx="5.2" ry="3.0" transform="rotate(-22.1 -159.2 19.3)"/>
+            <ellipse cx="-161.6" cy="13.3" rx="5.2" ry="3.0" transform="rotate(-110.6 -161.6 13.3)"/>
+            <ellipse cx="-163.8" cy="7.2" rx="5.2" ry="3.0" transform="rotate(-19.2 -163.8 7.2)"/>
+            <ellipse cx="-165.9" cy="1.1" rx="5.2" ry="3.0" transform="rotate(-108.6 -165.9 1.1)"/>
+            <ellipse cx="-167.9" cy="-5.1" rx="5.2" ry="3.0" transform="rotate(-17.3 -167.9 -5.1)"/>
+            <ellipse cx="-169.8" cy="-11.3" rx="5.2" ry="3.0" transform="rotate(-106.7 -169.8 -11.3)"/>
+            <ellipse cx="-171.6" cy="-17.5" rx="5.2" ry="3.0" transform="rotate(-15.6 -171.6 -17.5)"/>
+            <ellipse cx="-173.3" cy="-23.7" rx="5.2" ry="3.0" transform="rotate(-105.0 -173.3 -23.7)"/>
+            <ellipse cx="-174.9" cy="-30.0" rx="5.2" ry="3.0" transform="rotate(-14.0 -174.9 -30.0)"/>
+            <ellipse cx="-176.5" cy="-36.3" rx="5.2" ry="3.0" transform="rotate(-103.5 -176.5 -36.3)"/>
+            <ellipse cx="-177.9" cy="-42.6" rx="5.2" ry="3.0" transform="rotate(-12.5 -177.9 -42.6)"/>
+            <ellipse cx="-179.3" cy="-49.0" rx="5.2" ry="3.0" transform="rotate(-102.0 -179.3 -49.0)"/>
+            <ellipse cx="-180.6" cy="-55.3" rx="5.2" ry="3.0" transform="rotate(-11.1 -180.6 -55.3)"/>
+            <ellipse cx="-181.8" cy="-61.7" rx="5.2" ry="3.0" transform="rotate(-100.7 -181.8 -61.7)"/>
+            <ellipse cx="-183.0" cy="-68.0" rx="5.2" ry="3.0" transform="rotate(-10.3 -183.0 -68.0)"/>
+            <ellipse cx="-184.1" cy="-74.4" rx="5.2" ry="3.0" transform="rotate(-99.5 -184.1 -74.4)"/>
+            <ellipse cx="-185.2" cy="-80.8" rx="5.2" ry="3.0" transform="rotate(-9.1 -185.2 -80.8)"/>
+            <ellipse cx="-186.2" cy="-87.2" rx="5.2" ry="3.0" transform="rotate(-98.4 -186.2 -87.2)"/>
+            <ellipse cx="-187.1" cy="-93.6" rx="5.2" ry="3.0" transform="rotate(-8.0 -187.1 -93.6)"/>
+            <ellipse cx="-188.0" cy="-100.1" rx="5.2" ry="3.0" transform="rotate(-97.7 -188.0 -100.1)"/>
+            <ellipse cx="-188.8" cy="-106.5" rx="5.2" ry="3.0" transform="rotate(-7.0 -188.8 -106.5)"/>
+            <ellipse cx="-189.6" cy="-112.9" rx="5.2" ry="3.0" transform="rotate(-96.7 -189.6 -112.9)"/>
+            <ellipse cx="-190.3" cy="-119.4" rx="5.2" ry="3.0" transform="rotate(-6.0 -190.3 -119.4)"/>
+            <ellipse cx="-191.0" cy="-125.8" rx="5.2" ry="3.0" transform="rotate(-95.7 -191.0 -125.8)"/>
+            <ellipse cx="-191.6" cy="-132.3" rx="5.2" ry="3.0" transform="rotate(-5.5 -191.6 -132.3)"/>
+            <ellipse cx="-192.2" cy="-138.7" rx="5.2" ry="3.0" transform="rotate(-94.9 -192.2 -138.7)"/>
+            <ellipse cx="-192.7" cy="-145.2" rx="5.2" ry="3.0" transform="rotate(-4.6 -192.7 -145.2)"/>
+            <ellipse cx="-193.2" cy="-151.6" rx="5.2" ry="3.0" transform="rotate(-94.3 -193.2 -151.6)"/>
+            <ellipse cx="-193.7" cy="-158.1" rx="5.2" ry="3.0" transform="rotate(-3.8 -193.7 -158.1)"/>
+            <ellipse cx="-194.1" cy="-164.6" rx="5.2" ry="3.0" transform="rotate(-93.6 -194.1 -164.6)"/>
+            <ellipse cx="-194.5" cy="-171.0" rx="5.2" ry="3.0" transform="rotate(-3.3 -194.5 -171.0)"/>
+            <ellipse cx="-194.8" cy="-177.5" rx="5.2" ry="3.0" transform="rotate(-92.8 -194.8 -177.5)"/>
+            <ellipse cx="-195.2" cy="-184.0" rx="5.2" ry="3.0" transform="rotate(-2.6 -195.2 -184.0)"/>
+            <ellipse cx="-195.4" cy="-190.4" rx="5.2" ry="3.0" transform="rotate(-92.4 -195.4 -190.4)"/>
+            <ellipse cx="-195.7" cy="-196.9" rx="5.2" ry="3.0" transform="rotate(-1.9 -195.7 -196.9)"/>
+            <ellipse cx="-195.9" cy="-203.4" rx="5.2" ry="3.0" transform="rotate(-91.7 -195.9 -203.4)"/>
+            <ellipse cx="-196.1" cy="-209.9" rx="5.2" ry="3.0" transform="rotate(-1.5 -196.1 -209.9)"/>
+            <ellipse cx="-196.2" cy="-216.3" rx="5.2" ry="3.0" transform="rotate(-91.1 -196.2 -216.3)"/>
+            <ellipse cx="-196.4" cy="-222.8" rx="5.2" ry="3.0" transform="rotate(-0.9 -196.4 -222.8)"/>
+            <ellipse cx="-196.5" cy="-229.3" rx="5.2" ry="3.0" transform="rotate(-90.7 -196.5 -229.3)"/>
+            <ellipse cx="-196.5" cy="-235.8" rx="5.2" ry="3.0" transform="rotate(-0.4 -196.5 -235.8)"/>
+            <ellipse cx="-196.6" cy="-242.3" rx="5.2" ry="3.0" transform="rotate(-90.2 -196.6 -242.3)"/>
+            <ellipse cx="-196.6" cy="-248.7" rx="5.2" ry="3.0" transform="rotate(-0.0 -196.6 -248.7)"/>
+            <ellipse cx="-196.5" cy="-255.2" rx="5.2" ry="3.0" transform="rotate(-89.7 -196.5 -255.2)"/>
+            <ellipse cx="-196.5" cy="-261.7" rx="5.2" ry="3.0" transform="rotate(0.5 -196.5 -261.7)"/>
+            <ellipse cx="-196.4" cy="-268.2" rx="5.2" ry="3.0" transform="rotate(-89.3 -196.4 -268.2)"/>
+            <ellipse cx="-196.3" cy="-274.7" rx="5.2" ry="3.0" transform="rotate(1.0 -196.3 -274.7)"/>
+            <ellipse cx="-196.2" cy="-281.1" rx="5.2" ry="3.0" transform="rotate(-88.8 -196.2 -281.1)"/>
+            <ellipse cx="-196.1" cy="-287.6" rx="5.2" ry="3.0" transform="rotate(1.3 -196.1 -287.6)"/>
+            <ellipse cx="-195.9" cy="-294.1" rx="5.2" ry="3.0" transform="rotate(-88.4 -195.9 -294.1)"/>
+            <ellipse cx="-195.7" cy="-300.6" rx="5.2" ry="3.0" transform="rotate(1.8 -195.7 -300.6)"/>
+            <ellipse cx="-195.5" cy="-307.0" rx="5.2" ry="3.0" transform="rotate(-88.0 -195.5 -307.0)"/>
+            <ellipse cx="-195.3" cy="-313.5" rx="5.2" ry="3.0" transform="rotate(2.2 -195.3 -313.5)"/>
+            <ellipse cx="-195.0" cy="-320.0" rx="5.2" ry="3.0" transform="rotate(-87.7 -195.0 -320.0)"/>
+    </g>
+</svg>
