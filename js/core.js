@@ -1,10 +1,28 @@
+// base module: creates the MT namespace and the init queue (MT.register / MT.start); all other modules depend on it
 window.MT = window.MT || {};
 
 (function (MT) {
     "use strict";
 
+    var inits = [];
+
+    // register an init function to run on page start
+    MT.register = function (init) {
+        if (typeof init === "function") {
+            inits.push(init);
+        }
+    };
+
+    // run all registered init functions
+    MT.start = function () {
+        inits.forEach(function (init) {
+            init();
+        });
+    };
+
     MT.reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+    // save/remove something to/from storage
     MT.store = function (key, value) {
         try {
             if (value === null) {
@@ -18,6 +36,7 @@ window.MT = window.MT || {};
         return value;
     };
 
+    // load something from storage
     MT.load = function (key) {
         try {
             return localStorage.getItem(key);
@@ -26,21 +45,7 @@ window.MT = window.MT || {};
         }
     };
 
-    var toastTimer = null;
-
-    MT.toast = function (message) {
-        var toast = document.querySelector("[data-toast]");
-        if (!toast) {
-            return;
-        }
-        toast.textContent = message;
-        toast.classList.add("is-visible");
-        window.clearTimeout(toastTimer);
-        toastTimer = window.setTimeout(function () {
-            toast.classList.remove("is-visible");
-        }, 3800);
-    };
-
+    // init common logic for all pages
     MT.initChrome = function () {
         var header = document.querySelector("[data-header]");
         var toTop = document.querySelector("[data-to-top]");
@@ -82,21 +87,7 @@ window.MT = window.MT || {};
         document.querySelectorAll("[data-year]").forEach(function (node) {
             node.textContent = year;
         });
-
-        document.querySelectorAll("[data-copy]").forEach(function (button) {
-            button.addEventListener("click", function () {
-                var value = button.dataset.copy;
-
-                function done() {
-                    MT.toast("Адрес скопирован: " + value);
-                }
-
-                if (navigator.clipboard && navigator.clipboard.writeText) {
-                    navigator.clipboard.writeText(value).then(done, done);
-                } else {
-                    done();
-                }
-            });
-        });
     };
+
+    MT.register(MT.initChrome);
 })(window.MT);

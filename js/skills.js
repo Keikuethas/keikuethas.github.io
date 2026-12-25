@@ -1,5 +1,10 @@
+// depends on core.js (MT.register, MT.reduceMotion)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     MT.initSkills = function () {
         var grid = document.querySelector("[data-holo]");
@@ -100,4 +105,7 @@
 
         observer.observe(list);
     };
+
+    MT.register(MT.initSkills);
+    MT.register(MT.initLevels);
 })(window.MT);

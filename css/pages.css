@@ -13,17 +13,6 @@
     box-shadow: var(--shadow);
 }
 
-.form-wrap {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
-    gap: clamp(24px, 4vw, 48px);
-    align-items: start;
-}
-
-.form-wrap aside > .card + .card {
-    margin-top: 22px;
-}
-
 .project-section {
     position: relative;
     overflow: hidden;

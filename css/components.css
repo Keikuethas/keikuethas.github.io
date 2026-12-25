@@ -964,10 +964,6 @@ html[data-theme="light"] .holo__base {
     overflow-wrap: anywhere;
 }
 
-.terminal__lead {
-    margin: 0;
-}
-
 .terminal__text {
     margin: 0;
     white-space: pre-wrap;

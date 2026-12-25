@@ -1,5 +1,10 @@
+// depends on core.js (MT.register, MT.store)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     MT.initTheme = function () {
         var root = document.documentElement;
@@ -21,7 +26,11 @@
         toggle.addEventListener("click", function () {
             var next = root.dataset.theme === "light" ? "dark" : "light";
             apply(next);
-            MT.store("theme", next);
+            if (MT.store) {
+                MT.store("theme", next);
+            }
         });
     };
+
+    MT.register(MT.initTheme);
 })(window.MT);

@@ -1,5 +1,10 @@
+// depends on core.js (MT.register, MT.reduceMotion)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     var GAMES = [
         {
@@ -17,7 +22,7 @@
             link: "https://myindie.net/games/game/voshozhdenie-za-kofe",
             text:
                 "Кошка Пена отправляется на вершину Кофейной горы за самым вкусным кофе в мире. " +
-                "За ней вдогонку пускается её брат Рыжик. Но они даже не подозревают, "+
+                "За ней вдогонку пускается её брат Рыжик. Но они даже не подозревают, " +
                 "чем обернётся этот поход..."
         },
         {
@@ -69,8 +74,8 @@
             cover: "img/ASP.png",
             link: "https://myindie.net/games/game/a-special-player",
             text:
-                "Вы решили принять участие в шоу, в котором нужно проходить испытания, "+
-                "чтобы получить приз. Вам очень повезло: у вас особая роль. "+
+                "Вы решили принять участие в шоу, в котором нужно проходить испытания, " +
+                "чтобы получить приз. Вам очень повезло: у вас особая роль. " +
                 "Пока каждый в толпе борется за выживание, вы будете тем, кто дёргает за ниточки..." +
                 "\n\nНеудачный, но полезный опыт. Поняли важность чёткого разделения ответственности в команде."
         },
@@ -125,27 +130,17 @@
 
     function cardMarkup(game) {
         return (
-            '<button class="game-card" type="button" data-game="' +
-            game.id +
-            '" data-status="' +
-            game.status +
+            '<button class="game-card" type="button" data-game="' + game.id +
+            '" data-status="' + game.status +
             '" aria-expanded="false" aria-controls="gameDetail">' +
             '<span class="game-card__media">' +
-            '<img src="' +
-            game.cover +
-            '" alt="" width="640" height="640">' +
+            '<img src="' + game.cover + '" alt="" width="640" height="640">' +
             "</span>" +
             '<span class="game-card__body">' +
-            '<span class="game-card__title">' +
-            game.title +
+            '<span class="game-card__title">' + game.title + "</span>" +
+            '<span class="game-card__meta">' + game.meta + "</span>" +
             "</span>" +
-            '<span class="game-card__meta">' +
-            game.meta +
-            "</span>" +
-            "</span>" +
-            '<span class="game-card__status">' +
-            game.statusLabel +
-            "</span>" +
+            '<span class="game-card__status">' + game.statusLabel + "</span>" +
             "</button>"
         );
     }
@@ -155,42 +150,27 @@
         if (!game) {
             return;
         }
+
+        function liWrap(item) { return "<li>" + item + "</li>" }
+        function buildGameLink(link) {
+            return '<div class="game-detail__links">' +
+                '<a class="btn btn--small" href="' + link + '">Подробнее о проекте</a>' +
+                "</div>"
+        }
+
         detail.innerHTML =
             '<div class="game-detail__media">' +
-            '<img src="' +
-            game.cover +
-            '" alt="Обложка игры «' +
-            game.title +
-            '»" width="640" height="640" loading="lazy">' +
+            '<img src="' + game.cover +
+            '" alt="Обложка игры «' + game.title + '»" width="640" height="640" loading="lazy">' +
             "</div>" +
             "<div>" +
-            "<h2>" +
-            game.title +
-            "</h2>" +
+            "<h2>" + game.title + "</h2>" +
             '<ul class="game-detail__meta">' +
-            "<li>" +
-            game.genre +
-            "</li><li>" +
-            game.year +
-            "</li><li>" +
-            game.statusLabel +
-            "</li><li>" +
-            game.engine +
-            "</li>" +
+            liWrap(game.genre) + liWrap(game.year) + liWrap(game.statusLabel) + liWrap(game.engine) +
             "</ul>" +
-            '<p class="game-detail__text">' +
-            game.text +
-            "</p>" +
-            '<p class="game-detail__text"><strong>Роль в проекте:</strong> ' +
-            game.role +
-            "</p>" +
-            (game.link
-                ? '<div class="game-detail__links">' +
-                  '<a class="btn btn--small" href="' +
-                  game.link +
-                  '">Подробнее о проекте</a>' +
-                  "</div>"
-                : "") +
+            '<p class="game-detail__text">' + game.text + "</p>" +
+            '<p class="game-detail__text"><strong>Роль в проекте:</strong> ' + game.role + "</p>" +
+            (game.link ? buildGameLink(game.link) : "") +
             "</div>";
 
         cards.forEach(function (card) {
@@ -275,4 +255,6 @@
             select(detail, panel, cards, cards[0].dataset.game, false);
         }
     };
+
+    MT.register(MT.initGames);
 })(window.MT);

@@ -1,23 +1,14 @@
+// depends on core.js (MT.start)
 (function (MT) {
     "use strict";
 
-    function boot() {
-        MT.initChrome();
-        MT.initTheme();
-        MT.initNav();
-        MT.initReveal();
-        MT.initGames();
-        MT.initTeams();
-        MT.initTags();
-        MT.initStats();
-        MT.initSkills();
-        MT.initLevels();
-        MT.initForm();
+    if (!MT || !MT.start) {
+        return;
     }
 
     if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", boot);
+        document.addEventListener("DOMContentLoaded", MT.start);
     } else {
-        boot();
+        MT.start();
     }
 })(window.MT);

@@ -1,5 +1,10 @@
+// depends on core.js (MT.register)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     MT.initNav = function () {
         var burger = document.querySelector("[data-burger]");
@@ -38,4 +43,6 @@
             }
         });
     };
+
+    MT.register(MT.initNav);
 })(window.MT);

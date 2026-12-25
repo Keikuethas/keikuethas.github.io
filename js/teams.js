@@ -1,12 +1,16 @@
+// depends on core.js (MT.register, MT.store), reveal.js (MT.initReveal)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     var TEAMS = [
         {
             id: "murcoffe",
             kind: "Инди-команда",
             title: "Муркофе",
-            short: "Инди-команда, выросшая из джема",
             years: "С 2025 года",
             people: 5,
             crew: "Программист, 3 художника, СММщик",
@@ -21,7 +25,6 @@
             id: "manika",
             kind: "Джем-команда",
             title: "MaNikaTeam",
-            short: "Джем-команда MyIndie",
             years: "С 2025 года",
             people: 6,
             crew: "2 художника, 2 программиста и 2 композитора",
@@ -36,7 +39,6 @@
             id: "escapade",
             kind: "Студия",
             title: "Escapade games studio",
-            short: "Небольшая студия",
             years: "С 2026 года",
             people: 6,
             crew: "Геймдизайнер, нарративный дизайнер, программист, художник, 3D-моделлер, композитор",
@@ -51,7 +53,6 @@
             id: "keopint",
             kind: "Дуэт",
             title: "Дуэт с Keopint",
-            short: "Фуллстек разработка",
             years: "2026",
             people: 2,
             crew: "2 программиста",
@@ -91,28 +92,15 @@
 
     function cardMarkup(team) {
         return (
-            '<article class="team-pass" data-pass-cell="' +
-            team.id +
-            '">' +
-            '<button class="team-card" type="button" data-team="' +
-            team.id +
-            '" aria-expanded="false" aria-controls="teamPass-' +
-            team.id +
-            '">' +
+            '<article class="team-pass" data-pass-cell="' + team.id + '">' +
+            '<button class="team-card" type="button" data-team="' + team.id +
+            '" aria-expanded="false" aria-controls="teamPass-' + team.id + '">' +
             '<span class="team-card__shutter" aria-hidden="true"></span>' +
             '<span class="team-card__label">' +
-            '<span class="team-card__tag">' +
-            escape(team.kind) +
-            "</span>" +
-            '<span class="team-card__title">' +
-            escape(team.title) +
-            "</span>" +
-            '<span class="team-card__meta">' +
-            escape(team.years) +
-            "</span>" +
-            '<span class="team-card__crew" aria-hidden="true">' +
-            crewSlots(team.people) +
-            "</span>" +
+            '<span class="team-card__tag">' + escape(team.kind) + "</span>" +
+            '<span class="team-card__title">' + escape(team.title) + "</span>" +
+            '<span class="team-card__meta">' + escape(team.years) + "</span>" +
+            '<span class="team-card__crew" aria-hidden="true">' + crewSlots(team.people) + "</span>" +
             "</span>" +
             "</button>" +
             "</article>"
@@ -141,12 +129,9 @@
             .join("");
 
         return (
-            '<article class="terminal" id="teamPass-' +
-            team.id +
-            '" data-pass="' +
-            team.id +
-            '" aria-label="' +
-            escape(team.title) +
+            '<article class="terminal" id="teamPass-' + team.id +
+            '" data-pass="' + team.id +
+            '" aria-label="' + escape(team.title) +
             '">' +
             '<div class="terminal__screen">' +
             '<div class="terminal__load" data-load>' +
@@ -154,20 +139,12 @@
             '<div class="terminal__pct" data-load-pct>0%</div>' +
             "</div>" +
             '<div class="terminal__log" data-pass-log hidden>' +
-            '<dl class="terminal__rows">' +
-            rowsHtml +
-            "</dl>" +
-            '<p class="terminal__lead">' +
-            escape(team.short) +
-            ".</p>" +
-            '<div class="terminal__text">' +
-            escape(team.text) +
-            "</div>" +
+            '<dl class="terminal__rows">' + rowsHtml + "</dl>" +
+            '<div class="terminal__text">' + escape(team.text) + "</div>" +
             "</div>" +
             '<span class="terminal__caret" aria-hidden="true"></span>' +
             "</div>" +
-            '<button class="terminal__close" type="button" data-team-close>' +
-            "закрыть</button>" +
+            '<button class="terminal__close" type="button" data-team-close>' + "закрыть</button>" +
             "</article>"
         );
     }
@@ -256,7 +233,9 @@
                     cell.classList.remove("is-open");
                 }
             });
-            MT.store("teamOpen", "");
+            if (MT.store) {
+                MT.store("teamOpen", "");
+            }
         }
 
         function choose(index) {
@@ -278,7 +257,9 @@
             stage.hidden = false;
             stage.innerHTML = passMarkup(team);
             startLoad();
-            MT.store("teamOpen", team.id);
+            if (MT.store) {
+                MT.store("teamOpen", team.id);
+            }
         }
 
         lane.addEventListener("click", function (event) {
@@ -311,6 +292,10 @@
             }
         });
 
-        MT.initReveal();
+        if (MT.initReveal) {
+            MT.initReveal();
+        }
     };
+
+    MT.register(MT.initTeams);
 })(window.MT);

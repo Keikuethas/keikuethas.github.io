@@ -1,5 +1,10 @@
+// depends on core.js (MT.register)
 (function (MT) {
     "use strict";
+
+    if (!MT) {
+        return;
+    }
 
     var TAGS = [
         "Unity",
@@ -32,4 +37,6 @@
             );
         }).join("");
     };
+
+    MT.register(MT.initTags);
 })(window.MT);
